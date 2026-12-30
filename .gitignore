@@ -1,0 +1,29 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Node / frontend
+node_modules/
+dist/
+
+# Capacitor / Android generated
+buniyaad-setu-web/android/.gradle/
+buniyaad-setu-web/android/app/build/
+buniyaad-setu-web/android/build/
+buniyaad-setu-web/android/capacitor-cordova-android-plugins/build/
+buniyaad-setu-web/android/local.properties
+buniyaad-setu-web/android/app/src/main/assets/public/
+*.apk
+*.aab
+
+# Env / secrets
+.env
+.env.*
+appsettings.Development.json
+
+# OS
+Thumbs.db
+.DS_Store

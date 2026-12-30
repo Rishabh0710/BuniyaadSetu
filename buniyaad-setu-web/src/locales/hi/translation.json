@@ -1,0 +1,29 @@
+{
+  "common": {
+    "appName": "बुनियाद सेतु",
+    "submit": "जमा करें",
+    "cancel": "रद्द करें",
+    "next": "अगला",
+    "back": "वापस",
+    "loading": "लोड हो रहा है...",
+    "home": "घर",
+    "profile": "प्रोफ़ाइल",
+    "logout": "लॉग आउट करें"
+  },
+  "auth": {
+    "login": "लॉगिन करें",
+    "signup": "साइन अप करें",
+    "selectRole": "अपनी भूमिका चुनें",
+    "iAmHomeowner": "मेरे पास जमीन है",
+    "iAmContractor": "मैं निर्माण करता हूँ",
+    "phone": "फोन नंबर",
+    "password": "पासवर्ड",
+    "email": "ईमेल पता"
+  },
+  "dashboard": {
+    "welcome": "स्वागत है",
+    "activeProjects": "सक्रिय परियोजनाएं",
+    "totalBids": "कुल बोलियां",
+    "totalEarnings": "कुल आय"
+  }
+}

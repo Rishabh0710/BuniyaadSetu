@@ -1,0 +1,29 @@
+{
+  "common": {
+    "appName": "Buniyaad Setu",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "next": "Next",
+    "back": "Back",
+    "loading": "Loading...",
+    "home": "Home",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "selectRole": "Select Your Role",
+    "iAmHomeowner": "I'm a Homeowner",
+    "iAmContractor": "I'm a Contractor",
+    "phone": "Phone Number",
+    "password": "Password",
+    "email": "Email Address"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "activeProjects": "Active Projects",
+    "totalBids": "Total Bids",
+    "totalEarnings": "Total Earnings"
+  }
+}
